@@ -1,8 +1,8 @@
 site_name: Task Management
 site_url: https://docs.template.tiogars.fr
-repo_name: tiogars/template-java-solution
-repo_url: https://github.com/tiogars/template-java-solution
-edit_uri: edit/main/docs/src/
+repo_name: tiogars/template-docs
+repo_url: https://github.com/tiogars/template-docs
+edit_uri: edit/main/src/
 site_description: Documentation for task management with reusable tags and hierarchical nomenclatures.
 site_author: Tiogars
 copyright: © 2026, Tiogars
