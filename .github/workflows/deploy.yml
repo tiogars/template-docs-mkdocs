@@ -6,8 +6,6 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [docs-updated]
-  schedule:
-    - cron: "0 3 * * *"
 
 permissions:
   contents: read
