@@ -21,10 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout MkDocs configuration
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout template-docs sources
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: tiogars/template-docs
           path: template-docs
